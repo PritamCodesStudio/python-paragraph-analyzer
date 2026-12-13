@@ -26,7 +26,7 @@ A beginner-friendly Python project that analyzes a paragraph and provides useful
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/python-paragraph-analyzer.git
+   https://github.com/PritamCodesStudio/python-paragraph-analyzer.git
    ```
 
 2. Navigate to the project directory:
