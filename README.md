@@ -12,6 +12,10 @@ A beginner-friendly Python project that analyzes a paragraph and provides useful
 - Counts spaces.
 - Converts the paragraph into UPPERCASE.
 - Converts the paragraph into lowercase.
+- Sentence counter
+- Average word length calculator
+- Longest word finder
+- Shortest word finder
 
 ## 🛠️ Technologies Used
 
